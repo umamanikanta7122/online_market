@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - CourseHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <div class="logo">CourseHub</div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="course.html">Courses</a>
+        <a href="course.html">Categories</a>
+        <a href="index.html">About</a>
+      </nav>
+
+      <div class="nav-buttons">
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="signup.html" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="section-tag">All courses</p>
+        <h1>Explore courses that match your goals</h1>
+        <p class="page-banner-text">
+          Browse expert-led courses in development, design, data science, and business.
+        </p>
+      </div>
+    </section>
+
+    <section class="courses-page-section">
+      <div class="container courses-layout">
+
+        <aside class="filter-sidebar">
+          <h3>Filter Courses</h3>
+
+          <div class="filter-group">
+            <label for="search">Search</label>
+            <input type="text" id="search" placeholder="Search courses">
+          </div>
+
+          <div class="filter-group">
+            <label for="category">Category</label>
+            <select id="category">
+              <option>All Categories</option>
+              <option>Web Development</option>
+              <option>Data Science</option>
+              <option>UI/UX Design</option>
+              <option>Business</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="level">Level</label>
+            <select id="level">
+              <option>All Levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="price">Price</label>
+            <select id="price">
+              <option>All Prices</option>
+              <option>Free</option>
+              <option>Paid</option>
+            </select>
+          </div>
+        </aside>
+
+        <div class="courses-content">
+          <div class="courses-topbar">
+            <p>Showing 6 courses</p>
+            <select>
+              <option>Sort by Popularity</option>
+              <option>Newest</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+          </div>
+
+          <div class="courses-grid">
+
+            <div class="course-card">
+              <img src="https://picsum.photos/400/240?random=21" alt="HTML CSS JavaScript course">
+              <div class="course-card-content">
+                <span class="course-level">Beginner</span>
+
+                <h3>
+                  <a href="course-details.html">
+                    HTML, CSS & JavaScript Basics
+                  </a>
+                </h3>
+
+                <p class="instructor">By Rahul Kumar</p>
+                <p class="course-text">
+                  Build responsive websites and learn the fundamentals of front-end development.
+                </p>
+
+                <div class="course-meta">
+                  <span>⭐ 4.7</span>
+                  <span>₹699</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="course-card">
+              <img src="https://picsum.photos/400/240?random=22" alt="React development course">
+              <div class="course-card-content">
+                <span class="course-level">Intermediate</span>
+
+                <h3>
+                  <a href="course-details.html">
+                    React for Modern Web Apps
+                  </a>
+                </h3>
+
+                <p class="instructor">By Priya Nair</p>
+                <p class="course-text">
+                  Learn components, props, hooks, and routing by building real-world projects.
+                </p>
+
+                <div class="course-meta">
+                  <span>⭐ 4.8</span>
+                  <span>₹999</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="course-card">
+              <img src="https://picsum.photos/400/240?random=23" alt="Data science course">
+              <div class="course-card-content">
+                <span class="course-level">Intermediate</span>
+
+                <h3>
+                  <a href="course-details.html">
+                    Data Science with Python
+                  </a>
+                </h3>
+
+                <p class="instructor">By Sneha Rao</p>
+                <p class="course-text">
+                  Work with Pandas, NumPy, visualization, and practical machine learning basics.
+                </p>
+
+                <div class="course-meta">
+                  <span>⭐ 4.9</span>
+                  <span>₹1,199</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="course-card">
+              <img src="https://picsum.photos/400/240?random=24" alt="UI UX design course">
+              <div class="course-card-content">
+                <span class="course-level">Beginner</span>
+
+                <h3>
+                  <a href="course-details.html">
+                    UI/UX Design Essentials
+                  </a>
+                </h3>
+
+                <p class="instructor">By Arjun Dev</p>
+                <p class="course-text">
+                  Learn wireframing, visual hierarchy, design systems, and user-centered design.
+                </p>
+
+                <div class="course-meta">
+                  <span>⭐ 4.6</span>
+                  <span>₹849</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="course-card">
+              <img src="https://picsum.photos/400/240?random=25" alt="Digital marketing course">
+              <div class="course-card-content">
+                <span class="course-level">Beginner</span>
+
+                <h3>
+                  <a href="course-details.html">
+                    Digital Marketing Strategy
+                  </a>
+                </h3>
+
+                <p class="instructor">By Meera Shah</p>
+                <p class="course-text">
+                  Understand SEO, social media, branding, content strategy, and campaign planning.
+                </p>
+
+                <div class="course-meta">
+                  <span>⭐ 4.5</span>
+                  <span>₹599</span>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="course-card">
+              <img src="https://picsum.photos/400/240?random=26" alt="Business communication course">
+              <div class="course-card-content">
+                <span class="course-level">Popular</span>
+
+                <h3>
+                  <a href="course-details.html">
+                    Business Communication Skills
+                  </a>
+                </h3>
+
+                <p class="instructor">By Anita Joseph</p>
+                <p class="course-text">
+                  Improve presentations, email writing, workplace communication, and confidence.
+                </p>
+
+                <div class="course-meta">
+                  <span>⭐ 4.8</span>
+                  <span>₹749</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+
+      <div class="footer-col">
+        <h2 class="footer-logo">CourseHub</h2>
+        <p class="footer-text">
+          A modern online learning marketplace built for learners and instructors.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="course.html">Web Development</a></li>
+          <li><a href="course.html">Data Science</a></li>
+          <li><a href="course.html">UI/UX Design</a></li>
+          <li><a href="course.html">Business</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:support@coursehub.com">support@coursehub.com</a></li>
+          <li><a href="tel:+918466994046">+91 8466994046</a></li>
+          <li><a href="#">Rajahmundry, Andhra Pradesh</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 CourseHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
